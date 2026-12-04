@@ -1,0 +1,130 @@
+@charset "utf-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    background: #f3f5f9;
+    color: #333;
+    font-family: sans-serif;
+}
+
+.todo-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.todo-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.todo-header h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    color: #333;
+}
+
+.todo-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #888;
+}
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.todo-input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.todo-input:focus {
+    outline: none;
+    border-color: #5285d8;
+}
+
+.add-button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    background: #5285d8;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.add-button:hover {
+    background: #5285d8;
+}
+
+.todo-list h2 {
+    margin: 0 0 16px;
+    font-size: 18px;
+}
+
+.todo-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+   list-style: none;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+}
+
+.todo-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.todo-label input {
+    width: 16px;
+    height: 16px;
+    accent-color: #5285d8;
+}
+
+.delete-button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    background: #fceaea;
+    color: #d9534f;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: #f8d5d5;
+}
+
+.todo-item.completed span {
+    color: #aaa;
+    text-decoration: line-through;
+}

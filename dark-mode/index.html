@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="container" :class="{ dark: isDark }">
+      <h1>My Website</h1>
+      <p>localStorageを使ったダークモード切り替え</p>
+
+      <section class="content">
+        <h2>コンテンツエリア</h2>
+        <p>モードを切り替えてみましょう</p>
+      </section>
+
+      <button @click="toggleMode">
+        {{ isDark ?  "ライトモードに切り替える" : "ダークモードに切り替える"}}
+      </button>
+    </div>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
